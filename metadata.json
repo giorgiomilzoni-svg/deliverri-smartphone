@@ -1,0 +1,5 @@
+{
+  "name": "DeliVerri",
+  "description": "A food delivery order application allows users to select items, schedule delivery, and process payments.",
+  "requestFramePermissions": []
+}
